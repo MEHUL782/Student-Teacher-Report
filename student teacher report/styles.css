@@ -1,0 +1,50 @@
+/* styles.css - simple, neat, human-readable styling */
+:root {
+  --accent: #2b6cb0;
+  --muted: #666;
+  --bg: #f8fafc;
+  --card: #ffffff;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  background:var(--bg);
+  color:#111;
+  line-height:1.5;
+}
+
+.site-header{
+  background:linear-gradient(90deg,var(--accent),#1e90ff);
+  color:#fff;
+  padding:1rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.site-header nav a, .site-header nav button{
+  color:#fff;
+  margin-left:1rem;
+  text-decoration:none;
+}
+
+.container{max-width:1000px;margin:2rem auto;padding:1rem}
+
+.hero{background:var(--card);padding:2rem;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:1.25rem}
+.features article{background:var(--card);padding:1rem;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+
+.auth{max-width:420px;margin:3rem auto;padding:1.25rem;background:var(--card);border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.05)}
+label{display:block;margin-bottom:.6rem}
+input,select,textarea{width:100%;padding:.6rem;border-radius:6px;border:1px solid #e6e8eb;margin-top:.35rem}
+textarea{min-height:100px;resize:vertical}
+
+.btn{background:var(--accent);color:#fff;padding:.6rem 1rem;border:none;border-radius:8px;cursor:pointer}
+.btn-outline{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+.btn-small{padding:.35rem .6rem;font-size:.9rem}
+
+#teacherList, #myAppointments, #incomingAppointments, #pendingTeachers, #allAppointments{margin-top:.6rem}
+.card{background:#fff;padding:.8rem;border-radius:8px;margin-bottom:.6rem;border:1px solid #eef2f6}
+pre{background:#0b1220;color:#cfe8ff;padding:1rem;border-radius:6px;overflow:auto;}

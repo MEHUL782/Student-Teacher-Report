@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Student Dashboard</h1>
+    <nav>
+      <button id="logoutBtn" class="btn btn-small">Logout</button>
+    </nav>
+  </header>
+  <main class="container">
+    <section>
+      <h2>Search Teachers</h2>
+      <input id="searchTeacher" placeholder="Search by name, dept or subject" />
+      <div id="teacherList"></div>
+    </section>
+
+    <section>
+      <h2>My Appointments</h2>
+      <div id="myAppointments"></div>
+    </section>
+
+    <section>
+      <h2>Send Message</h2>
+      <form id="messageForm">
+        <label>To (teacher email)<input id="msgTo" required /></label>
+        <label>Message<textarea id="msgText" required></textarea></label>
+        <button class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/firebase-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
